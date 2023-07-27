@@ -1,1 +1,1 @@
-Welcome to the config_manager wiki!
+boy github should really lock these things down. 😬
